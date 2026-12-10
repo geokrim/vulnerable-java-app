@@ -89,7 +89,7 @@ public class VulnerableController {
     @PostMapping("/login")
     public Map<String, Object> login(@RequestBody Map<String, String> credentials) {
         String username = credentials.get("username");
-        logger.info("Login attempt for user: {}", username);
+        logger.info("Login attempt");
 
         Map<String, Object> response = new HashMap<>();
         for (Map<String, Object> user : users) {
